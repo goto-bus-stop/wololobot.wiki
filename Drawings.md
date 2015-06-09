@@ -7,3 +7,4 @@ Drawing commands:
  - `!play` Enter the drawing
  - `!winners`: Displays the winners of the drawing
 
+By default, subscribers have twice the chances of non-subscribers to win. This can be configured on the server.
